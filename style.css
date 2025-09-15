@@ -1,0 +1,139 @@
+body{
+    padding:0px ;
+    margin: 0px;
+}
+ nav {
+      display: flex;
+      justify-content: space-between;   /* Center me karne ke liye */
+      align-items: center;
+      padding: 20px;
+     flex-wrap: wrap;
+    
+    }
+     nav a{
+        margin-left: 40px;
+        color: grey;
+        text-decoration: none;
+    }
+    #EMMY{
+       color: rgb(4, 4, 149);
+       font-size: 25px;
+    }
+    .nav_button{
+        margin-left: 250px;
+        border: 1px solid blue;
+        background-color: blue;
+        color: white;
+        width: 100px;
+        border-radius: 4px;
+    }
+.name{
+    text-align: start;
+    margin-bottom: 10px;
+}
+.intro{
+    font-size: medium; 
+    text-align: start; 
+    margin-top: 20px;
+}
+.buttons{
+   text-align: start; 
+   margin-bottom: 30px;
+}
+.buttons button{
+    width: 200px;
+   margin-top: 20px;
+   padding: 6px;
+   color: white;
+   background-color: rgb(2, 2, 109);
+   border-radius:3px ;
+}
+button:hover{
+    background-color: rgb(3, 3, 75);
+}
+    .svg{
+        width: 25px;
+        height: 25px;
+        margin-left: 25px;
+    }
+    .icons_container{
+        margin-top: 40px;
+        text-align: start;
+    }
+    .icons_container svg {
+       border: 1px solid black;
+       border-radius: 50%;
+       padding: 2px;
+    }
+    .khwahish_container{
+       flex: 1;
+      
+       padding: 20px;
+    }
+    .web_designer{
+        font-size: 50px;
+        font-family: 'Times New Roman', Times, serif;
+        margin: 0px;
+        text-align: start;
+      
+    }
+  .inner_div_1{
+     position: relative;
+     transform: none; 
+     text-align: start;
+     padding: 20px;
+
+
+  }
+
+  .img_container{
+    
+    display: flex;              
+    justify-content: center;    
+    align-items: center;
+   max-height: 600px;             
+    max-height: 600px;          
+    overflow: hidden;
+  }
+
+  .main_section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 40px 60px;
+  }
+   .img_container img{
+
+    max-width: 100%;    
+    height: auto;      
+   
+    object-fit: contain; 
+   }
+
+
+   @media screen and (max-width:768px) {
+    nav{
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+    }
+    nav a {
+        margin-left: 0;
+        display: block;
+        padding: 6px 0;
+    }
+    nav button{
+            margin-left: 0;
+            width: 100%;
+            max-width: 250px;
+    }
+   }
+   @media screen and (max-width:480px){
+    #EMMY{
+        font-size: 20px;
+    }
+    nav{
+        padding: 12px;
+    }
+   }
